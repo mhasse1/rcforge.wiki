@@ -8,10 +8,10 @@ The core idea is to replace monolithic configuration files with smaller, logical
 
 Here are the main pages to help you get started and understand rcForge v0.4.1:
 
-* **[[Getting Started with rcForge]]**: Learn how to install rcForge, activate it, and make your first customization[cite: 1].
-* **[[Core Concepts Explained]]**: Understand the script naming convention, sequence numbers, and loading order[cite: 46].
-* **[[Using the `rc` Command]]**: Discover how to use the main `rc` command interface and its built-in utilities[cite: 67].
-* **[[Basic Customization Examples]]**: See practical examples for setting environment variables, adding aliases, and more[cite: 75].
+* **[[1. Getting Started with rcForge]]**: Learn how to install rcForge, activate it, and make your first customization[cite: 1].
+* **[[2. Core Concepts Explained]]**: Understand the script naming convention, sequence numbers, and loading order[cite: 46].
+* **[[3. Using the rc Command]]**: Discover how to use the main `rc` command interface and its built-in utilities[cite: 67].
+* **[[4. Basic Customization Examples]]**: See practical examples for setting environment variables, adding aliases, and more[cite: 75].
 
 *(Use the sidebar for navigation between pages.)*
 
