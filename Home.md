@@ -15,6 +15,6 @@ Here are the main pages to help you get started and understand rcForge v0.4.1:
 
 ## Other Resources
 
-* **[[GitHub Repository]]**(https://github.com/mhasse1/rcforge): Find the source code, README, and main project information.
-* **[[Issues]]**(https://github.com/mhasse1/rcforge/issues): Report bugs or suggest features.
-* **[[From Chaos to Control]](https://www.linkedin.com/pulse/from-chaos-control-how-i-transformed-my-shell-config-open-mark-hasse-6wqcc)**: Read the story behind rcForge
+* **[GitHub Repository](https://github.com/mhasse1/rcforge)**: Find the source code, README, and main project information.
+* **[Issues](https://github.com/mhasse1/rcforge/issues)**: Report bugs or suggest features.
+* **[From Chaos to Control](https://www.linkedin.com/pulse/from-chaos-control-how-i-transformed-my-shell-config-open-mark-hasse-6wqcc)**: Read the story behind rcForge
