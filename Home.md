@@ -13,8 +13,6 @@ Here are the main pages to help you get started and understand rcForge v0.4.1:
 * **[[3. Using the rc Command]]**: Discover how to use the main `rc` command interface and its built-in utilities.
 * **[[4. Basic Customization Examples]]**: See practical examples for setting environment variables, adding aliases, and more.
 
-*(Use the sidebar for navigation between pages.)*
-
 ## Other Resources
 
 * **[[GitHub Repository]]**(https://github.com/mhasse1/rcforge): Find the source code, README, and main project information.
